@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Image Gallery</h1>
+
+  
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="animals">Animals</button>
+  </div>
+
+  
+  <div class="gallery">
+    <div class="gallery-item" data-category="nature">
+      <img src="assets/img/Nature.jpg" alt="Nature">
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="assets/img/City.jpg" alt="City">
+    </div>
+    <div class="gallery-item" data-category="animals">
+      <img src="assets/img/Animal.jpg" alt="Animal">
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="assets/img/Forest.jpg" alt="Forest">
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="assets/img/City Building.jpg" alt="City Building">
+    </div>
+    <div class="gallery-item" data-category="animals">
+      <img src="assets/img/Bird.jpg" alt="Bird">
+    </div>
+  </div>
+
+  
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img" alt="Expanded View">
+    <div class="lightbox-controls">
+      <button id="prev">&#10094;</button>
+      <button id="next">&#10095;</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
